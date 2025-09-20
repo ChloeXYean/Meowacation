@@ -1,0 +1,5 @@
+CUST1|jhieying|Ng Jhie Ying|123456A|0123456789|jhieying@gmail.com
+CUST2|ali123|Ali|123456A|0123456789|ali123@gmail.com
+CUST3|abc321|ali ting|123456A|0123456789|abc321@gmail.com
+CUST4|hhh321|huang lee qing|123456A|0122245694|hhh@gmail.com
+CUST5|rrr123|fhufew|123456A|1234567890|hhh@gmail.com

@@ -1,0 +1,30 @@
+101|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Available
+102|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Occupied
+103|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Occupied
+104|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Available
+105|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Available
+106|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Available
+107|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Available
+108|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Available
+109|1|Standard Room|150.00|A simple room with essential amenities for solo travelers or couples.|Available
+111|2|Deluxe Room|250.00|A more spacious and upgraded room with additional amenities.|Available
+112|2|Deluxe Room|250.00|A more spacious and upgraded room with additional amenities.|Available
+113|2|Deluxe Room|250.00|A more spacious and upgraded room with additional amenities.|Available
+114|2|Deluxe Room|250.00|A more spacious and upgraded room with additional amenities.|Available
+121|3|Family Room|350.00|A larger room with multiple beds, ideal for families or small groups.|Available
+122|3|Family Room|350.00|A luxurious room with separate living and sleeping areas.|Occupied
+123|3|Family Room|350.00|A luxurious room with separate living and sleeping areas.|Occupied
+124|3|Family Room|350.00|A luxurious room with separate living and sleeping areas.|Available
+131|5|Suite|600.00|Designed for business travelers, featuring a workspace and premium amenities.|Available
+132|5|Suite|600.00|Designed for business travelers, featuring a workspace and premium amenities.|Occupied
+133|5|Suite|600.00|A luxurious room with separate living and sleeping areas.|Available
+134|5|Suite|600.00|A larger room with multiple beds, ideal for families or small groups.|Available
+141|2|Executive Room|350.00|A larger room with multiple beds, ideal for families or small groups.|Available
+142|2|Executive Room|350.00|A luxurious room with separate living and sleeping areas.|Available
+143|2|Executive Room|350.00|Designed for business travelers, featuring a workspace and premium amenities.|Available
+144|2|Executive Room|350.00|Designed for business travelers, featuring a workspace and premium amenities.|Available
+145|3|Family Room|100000.00|A simple room with essential amenities for solo travelers or couples.|Occupied
+201|2|Deluxe Room|2.00|A more spacious and upgraded room with additional amenities.|Available
+146|2|Deluxe Room|2.00|A more spacious and upgraded room with additional amenities.|Available
+202|2|Deluxe Room|2.00|A more spacious and upgraded room with additional amenities.|Available
+147|1|Standard Room|1.00|A simple room with essential amenities for solo travelers or couples.|Occupied
